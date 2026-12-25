@@ -1,1 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Resume and portfolio of Your Name">
+  <title>Your Name | Resume</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #1d2939;
+      --muted: #667085;
+      --accent: #176b87;
+      --line: #e4e7ec;
+      --surface: #ffffff;
+      --background: #f5f7fa;
+    }
 
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--ink);
+      font: 16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+
+    a { color: var(--accent); }
+    a:focus-visible { outline: 3px solid #f4b740; outline-offset: 3px; }
+
+    .page {
+      width: min(900px, calc(100% - 32px));
+      margin: 48px auto;
+      padding: clamp(24px, 6vw, 64px);
+      background: var(--surface);
+      border-radius: 16px;
+      box-shadow: 0 12px 40px rgb(16 24 40 / 8%);
+    }
+
+    header {
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.2rem, 6vw, 3.5rem);
+      line-height: 1.1;
+      letter-spacing: -0.04em;
+    }
+
+    .headline { margin: 12px 0; color: var(--accent); font-size: 1.2rem; }
+    .contact { display: flex; flex-wrap: wrap; gap: 8px 20px; color: var(--muted); }
+    .contact a { text-decoration: none; }
+    .contact a:hover { text-decoration: underline; }
+
+    .download {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 16px;
+      border-radius: 8px;
+      background: var(--accent);
+      color: white;
+      font-weight: 650;
+      text-decoration: none;
+    }
+
+    .download:hover { background: #12566d; }
+
+    section { margin-top: 32px; }
+    h2 {
+      margin: 0 0 14px;
+      font-size: 1.15rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .entry { margin: 0 0 22px; }
+    .entry h3 { margin: 0; font-size: 1.05rem; }
+    .meta { margin: 2px 0 8px; color: var(--muted); }
+    ul { margin: 8px 0 0; padding-left: 22px; }
+    li + li { margin-top: 5px; }
+
+    .skills { color: var(--muted); }
+
+    @media (max-width: 600px) {
+      .page { width: 100%; margin: 0; border-radius: 0; }
+    }
+
+    @media print {
+      body { background: white; }
+      .page { width: 100%; margin: 0; padding: 0; box-shadow: none; }
+      .download { display: none; }
+      a { color: inherit; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <h1>Your Name</h1>
+      <p class="headline">Your Role or Professional Headline</p>
+
+      <div class="contact" aria-label="Contact information">
+        <a href="mailto:you@example.com">you@example.com</a>
+        <a href="https://www.linkedin.com/in/your-profile">LinkedIn</a>
+        <a href="https://github.com/your-username">GitHub</a>
+        <span>Your City, Country</span>
+      </div>
+
+      <a class="download" href="resume.pdf" download>Download my resume (PDF)</a>
+    </header>
+
+    <section aria-labelledby="about-heading">
+      <h2 id="about-heading">About</h2>
+      <p>
+        Write a short summary about your experience, strengths, and the kind
+        of work you’re looking for. Keep it relevant to the roles you want.
+      </p>
+    </section>
+
+    <section aria-labelledby="experience-heading">
+      <h2 id="experience-heading">Experience</h2>
+
+      <article class="entry">
+        <h3>Job Title — Company Name</h3>
+        <p class="meta">City, Country · Jan 2022 – Present</p>
+        <ul>
+          <li>Describe a meaningful achievement and its impact.</li>
+          <li>Highlight tools, skills, or responsibilities relevant to your goals.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <h3>Previous Job Title — Previous Company</h3>
+        <p class="meta">City, Country · Jun 2019 – Dec 2021</p>
+        <ul>
+          <li>Summarize a project, result, or contribution.</li>
+          <li>Use specific outcomes where possible.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section aria-labelledby="education-heading">
+      <h2 id="education-heading">Education</h2>
+      <article class="entry">
+        <h3>Degree or Qualification — School Name</h3>
+        <p class="meta">City, Country · 2015 – 2019</p>
+      </article>
+    </section>
+
+    <section aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Skills</h2>
+      <p class="skills">Add your skills here, separated by commas — for example: Project Management, HTML, Research, Communication.</p>
+    </section>
+
+    <section aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Projects</h2>
+      <article class="entry">
+        <h3><a href="https://example.com">Project Name</a></h3>
+        <p>Briefly explain what you made, your role, and the result.</p>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
